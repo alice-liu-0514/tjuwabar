@@ -1,0 +1,24 @@
+{
+  "_comment": "序廳。number 用「序」。accent 只能是 millet-gold / ochre-red / bead-teal / millet-green 四選一（millet-green 保留給第六展間）。illustration 換圖時只需把新檔案放進 public/illustrations/ 並改這裡的路徑，檔名建議延用 room-0.svg。",
+  "id": "room-0",
+  "number": "序",
+  "titleZh": "太陽照進陶壺的那天",
+  "titleEn": "The Day the Sun Reached the Clay Pot",
+  "titlePaiwan": null,
+  "accent": "millet-gold",
+  "body": {
+    "zh": [
+      "在排灣族的創世敘事裡,太陽、陶壺與百步蛇是反覆出現的三個元素。流傳的其中一個版本說:百步蛇長年守護著陶壺裡的蛋,直到有一天曙光照入壺中,陶壺裂開,祖先由此誕生。",
+      "這只是流傳版本之一。土坂各家族口傳的細節略有出入——誰先誰後、哪一家的陶壺、哪一道曙光,各有各的說法。這份差異本身,就是文化活著的證據。",
+      "接下來的七個展間,會沿著這個開端,一路走到今天的土坂——從人神之間的約定,到街道上的日常,再到教室裡種下的未來。"
+    ],
+    "en": [
+      "In Paiwan creation narratives, the sun, the clay pot, and the hundred-pace snake recur as three central elements. One version tells of a snake that guarded the eggs inside a clay pot for years, until dawn light reached inside, the pot cracked open, and the ancestors were born.",
+      "This is only one version among several. Families in Tjuwabar carry slightly different details in their oral accounts — whose pot, which light, in what order. That difference is itself evidence that the culture is still alive.",
+      "The seven rooms that follow trace a path from this beginning to Tjuwabar today — from a covenant between people and spirits, to the everyday life of its streets, to a future being planted in its classrooms."
+    ]
+  },
+  "illustration": "/illustrations/room-0.svg",
+  "etiquette": null,
+  "exitLinks": null
+}

@@ -1,0 +1,24 @@
+{
+  "_comment": "第五展間,呼應 /visit 頁的店家清單。這裡是概念性的引言,實際店家資料在 content/shops.json。",
+  "id": "room-5",
+  "number": "05",
+  "titleZh": "土坂時間",
+  "titleEn": "Tjuwabar Time",
+  "titlePaiwan": null,
+  "accent": "millet-gold",
+  "body": {
+    "zh": [
+      "「土坂時間」是在地的一個品牌概念:走進土坂,先把你原本習慣的時間感放下。這裡的時間是小米農事的循環、五年一度的祭儀節奏,以及與山林共存的日常步調。",
+      "在土坂,有幾個可以實際體驗這種時間感的據點:卡路風工坊教授藤編工藝,做出藤耳杯、月牙藤包;深山野熊號提供部落風味的餐食;不懂生活園區則提供住宿與露營,讓旅人跟著部落夥伴一起共煮共食。",
+      "這些不是「景點」,更像是被邀請進入的日常。詳細店家與體驗資訊,在資訊分頁的「商店與體驗」都找得到。"
+    ],
+    "en": [
+      "'Tjuwabar Time' is a local brand concept: to enter Tjuwabar is to set aside the sense of time you're used to. Here, time follows the cycle of millet farming, the five-year rhythm of Maljeveq, and the everyday pace of living alongside the mountains and forest.",
+      "A few places let you actually experience this sense of time: Karofeng Workshop teaches rattan weaving — rattan-rimmed cups, crescent-shaped rattan bags; Shenshan Yexiong Hao serves community-style meals; and Budong Life Camp offers lodging and camping, inviting travelers to cook and eat alongside community members.",
+      "These aren't 'attractions' so much as an invitation into daily life. Full details on shops and experiences are on the Visit page."
+    ]
+  },
+  "illustration": "/illustrations/room-5.svg",
+  "etiquette": null,
+  "exitLinks": null
+}

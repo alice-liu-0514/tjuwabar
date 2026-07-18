@@ -1,0 +1,24 @@
+{
+  "_comment": "第二展間。三個家名 Patjaljinuk / Saljingusan / Radan 皆已收錄在 glossary.json,行文中用 PaiwanTerm 標註。",
+  "id": "room-2",
+  "number": "02",
+  "titleZh": "三家的火",
+  "titleEn": "The Fires of Three Families",
+  "titlePaiwan": null,
+  "accent": "ochre-red",
+  "body": {
+    "zh": [
+      "土坂由三個傳統領袖家系共同構成:Patjaljinuk(包家)、Saljingusan(古家)、Radan(陳家)。三家各自傳承祖靈屋與祭儀角色,共同支撐起部落的祭儀體系。",
+      "其中 Radan 家的遷徙史特別清楚:日治時期,這一支從屏東舊古樓(Kuljaljau)遷來土坂,隨行帶來了祭祀器物與巫師的法袋。如今 Radan 家的祖靈屋保留了相當完整的樣貌,對外呈現出類似小型博物館的展示空間。",
+      "三家的關係不是誰統治誰,而更像是三把火分別看顧著各自的責任,在五年祭這樣的大事上再度匯聚。"
+    ],
+    "en": [
+      "Tjuwabar is built upon three traditional chiefly lineages: Patjaljinuk, Saljingusan, and Radan. Each family maintains its own ancestral house and ceremonial role, and together they sustain the community's ritual system.",
+      "The Radan family's history of migration is especially well documented: during the Japanese colonial era, this line relocated to Tjuwabar from Kuljaljau in Pingtung, bringing with them ritual implements and a shaman's ceremonial bag. Today the Radan ancestral house remains remarkably intact, presented to visitors in a form resembling a small museum.",
+      "The relationship among the three families is not one of hierarchy but closer to three fires, each tending its own responsibility, converging again for events as significant as Maljeveq."
+    ]
+  },
+  "illustration": "/illustrations/room-2.svg",
+  "etiquette": null,
+  "exitLinks": null
+}

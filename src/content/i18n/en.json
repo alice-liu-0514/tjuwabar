@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "brand": "Tjuwabar",
+    "exhibition": "Exhibition",
+    "culture": "Culture",
+    "map": "Map",
+    "visit": "Visit",
+    "school": "School",
+    "guide": "Guide",
+    "about": "About",
+    "langZh": "中文",
+    "langEn": "EN"
+  },
+  "common": {
+    "openInGoogleMaps": "Open in Google Maps",
+    "backToTop": "Back to the prologue",
+    "readMore": "Read the full passage",
+    "placeholderPending": "Content pending from the school",
+    "notAvailable": "Not yet available"
+  },
+  "home": {
+    "startButton": "Enter the first room",
+    "countdownTitle": "Until the next Maljeveq",
+    "countdownDays": "days",
+    "countdownFestivalYear": "This year is a Maljeveq year",
+    "countdownNote": "Exact dates follow official community announcements"
+  },
+  "culture": {
+    "title": "Culture",
+    "subtitleEn": "Culture",
+    "intro": "A fuller account of Tjuwabar's cultural background than the narrative homepage, for readers who want to go deeper.",
+    "mythTitle": "Creation Myth",
+    "mythBody": "The sun, the clay pot, and the hundred-pace snake recur as three central elements in Paiwan creation narratives. One version tells of a snake guarding the eggs inside a clay pot for years, until dawn light reached inside, the pot cracked, and the ancestors were born. This is one version among several — details vary slightly between families' oral accounts.",
+    "maljeveqTitle": "Maljeveq",
+    "maljeveqBody": "Maljeveq is a covenant rite between people and ancestral spirits. Every five years, the people of Tjuwabar welcome spirits down from Dawu Mountain and renew that covenant. Recorded continuously since 1913, it survived Japanese colonial rule and the arrival of foreign religions intact, making it one of the representative rites of the eastern Paiwan groups.",
+    "familiesTitle": "The Three Chiefly Families",
+    "familiesBody": "Tjuwabar is built upon three chiefly lineages: Patjaljinuk, Saljingusan, and Radan. The Radan family relocated from Kuljaljau in Pingtung during the Japanese colonial era, bringing ritual implements and a shaman's ceremonial bag. Their ancestral house today is presented in a form resembling a small museum."
+  },
+  "map": {
+    "title": "Map",
+    "subtitleEn": "Map",
+    "intro": "Click a point on the map to read its story.",
+    "closeCard": "Close"
+  },
+  "visit": {
+    "title": "Visit",
+    "subtitleEn": "Visit",
+    "intro": "Listings below come from content/shops.json — adding a shop never requires touching code.",
+    "filterAll": "All",
+    "filterWorkshop": "Workshops",
+    "filterFood": "Food",
+    "filterStay": "Stay",
+    "filterTour": "Tours"
+  },
+  "school": {
+    "title": "School",
+    "subtitleEn": "School",
+    "philosophyTitle": "Educational Philosophy",
+    "coursesTitle": "Four Seasonal Theme Courses",
+    "innovativeTitle": "Innovative Teaching",
+    "honorsTitle": "Honors",
+    "newsTitle": "Latest News"
+  },
+  "guide": {
+    "title": "Guide",
+    "subtitleEn": "Guide",
+    "transportationTitle": "Getting There",
+    "seasonsTitle": "When to Visit",
+    "faqTitle": "FAQ"
+  },
+  "about": {
+    "title": "About",
+    "subtitleEn": "About",
+    "sourceTitle": "Sources",
+    "sourceBody": "This site's content draws on public documentation and materials provided by the community and school. Content marked 'pending community confirmation' indicates information still awaiting verification — corrections and additions from the community and school are welcome.",
+    "ethicsTitle": "A Note on Pattern Ethics",
+    "ethicsBody": "This site does not reproduce any figurative family-specific patterns or recognizable hundred-pace snake or hawk-eagle feather imagery. All decorative motifs are abstract geometric designs inspired by Paiwan visual language, and do not represent any specific family. Patterns carry hierarchical meaning in Paiwan culture — please do not mistake this site's abstract decoration for authentic family patterns.",
+    "contactTitle": "Corrections & Contact",
+    "contactBody": "If you notice an error or omission, corrections from the community and school are always welcome.",
+    "contactPending": "Contact details will be posted here once confirmed with the community and school."
+  },
+  "notFound": {
+    "title": "This Room Isn't Open Yet",
+    "body": "The page you're looking for doesn't exist, or may still be under preparation.",
+    "backHome": "Back to the exhibition"
+  },
+  "footer": {
+    "text": "Tjuwabar — An Online Exhibition of Village Culture"
+  }
+}

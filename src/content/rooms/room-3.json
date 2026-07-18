@@ -1,0 +1,41 @@
+{
+  "_comment": "第三展間,唯一需要 etiquette 欄位的展間(EtiquetteNotice 元件會讀這裡)。語氣必須莊重,不可娛樂化,這是設計文件明訂的文化紅線之一,修改文案時務必保持。",
+  "id": "room-3",
+  "number": "03",
+  "titleZh": "刺球的天空",
+  "titleEn": "The Sky of the Ball-Piercing Rite",
+  "titlePaiwan": null,
+  "accent": "ochre-red",
+  "body": {
+    "zh": [
+      "刺球,是五年祭中最核心的祭儀環節。祭司將附有靈力的福球拋向天空,勇士們手持祭竿在下方接應刺取。福球被視為祖靈帶來的運勢,每一顆被刺中的球都必須經過化解與祭祀,並保存至下一屆五年祭。",
+      "祭竿本身也帶有階序:頭目所用的祭竿刻有百步蛇紋飾,並配有五道刺環;貴族的祭竿為素面,配一至二道刺環;平民所用的祭竿則為素面、無刺環。這套階序,是排灣族社會制度在祭儀中的具體呈現。",
+      "刺球的天空,是屬於土坂人與祖靈之間的天空。外來的訪客可以在外圍安靜觀看,但這裡不是表演現場。"
+    ],
+    "en": [
+      "The ball-piercing rite is the central ceremony of Maljeveq. The presiding priest casts spirit-imbued balls into the air, and warriors stand ready below with ritual poles to catch and pierce them. Each ball is believed to carry fortune brought by ancestral spirits; every ball that is pierced must be ritually resolved and venerated, then kept until the next Maljeveq.",
+      "The ritual poles themselves carry a hierarchy: a chief's pole bears a hundred-pace snake motif and five piercing rings; a noble's pole is plain with one or two rings; a commoner's pole is plain with none. This hierarchy is a direct expression of Paiwan social order within the ceremony.",
+      "The sky above the ball-piercing rite belongs to the people of Tjuwabar and their ancestral spirits. Visitors may watch quietly from the periphery — but this is not a performance."
+    ]
+  },
+  "illustration": "/illustrations/room-3.svg",
+  "etiquette": {
+    "titleZh": "參觀禮儀",
+    "titleEn": "Visitor Etiquette",
+    "itemsZh": [
+      "請站在祭儀外圍觀看,不要進入祭儀進行的核心區域",
+      "絕不跨越祭竿或觸碰祭儀器物",
+      "保持安靜,不干擾祭司與勇士的動作與節奏",
+      "拍照前請先確認是否被允許;部分祭儀環節不開放拍攝",
+      "這是人神之間的約定,不是觀光表演,請以參與莊重場合的心情前來"
+    ],
+    "itemsEn": [
+      "Please watch from the periphery — do not enter the core ceremonial area",
+      "Never step across the ritual poles or touch ceremonial implements",
+      "Stay quiet and avoid disrupting the priest's or warriors' movements and pacing",
+      "Confirm before photographing — some parts of the rite are not open to photography",
+      "This is a covenant between people and spirits, not a tourist performance — please approach it with the same respect you would bring to any solemn occasion"
+    ]
+  },
+  "exitLinks": null
+}

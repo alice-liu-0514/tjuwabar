@@ -1,0 +1,33 @@
+{
+  "_comment": "排灣語詞彙表。key 是詞彙原文（英文字母，會被 PaiwanTerm 元件用來查找），zh/en 是雙語釋義。新增詞彙時直接複製一組 key。範例：\"vusam\": { \"zh\": \"小米種子；引申為頭目、繼承、傳承之意\", \"en\": \"Millet seed; by extension: chief, heir, cultural inheritance\" }",
+  "terms": {
+    "Tjuwabar": {
+      "zh": "土坂，本部落的名稱",
+      "en": "Tjuwabar, the name of this community"
+    },
+    "maljeveq": {
+      "zh": "五年祭；人神盟約祭，迎接大武山祖靈的核心祭儀",
+      "en": "Maljeveq — the quinquennial rite, a covenant ceremony welcoming ancestral spirits from Dawu Mountain"
+    },
+    "vusam": {
+      "zh": "小米種子；引申為頭目、繼承、種苗與傳承之意",
+      "en": "Millet seed; by extension, chief, heir, and cultural inheritance"
+    },
+    "qavai": {
+      "zh": "小米粽，傳統食物之一",
+      "en": "Qavai, a traditional millet dumpling"
+    },
+    "Patjaljinuk": {
+      "zh": "包家，土坂三家傳統領袖之一",
+      "en": "Patjaljinuk (Pau family), one of Tjuwabar's three chiefly families"
+    },
+    "Saljingusan": {
+      "zh": "古家，土坂三家傳統領袖之一",
+      "en": "Saljingusan (Gu family), one of Tjuwabar's three chiefly families"
+    },
+    "Radan": {
+      "zh": "陳家，土坂三家傳統領袖之一；日治時期自屏東舊古樓遷來",
+      "en": "Radan (Chen family), one of Tjuwabar's three chiefly families, who relocated from Kuljaljau in Pingtung during the Japanese colonial era"
+    }
+  }
+}

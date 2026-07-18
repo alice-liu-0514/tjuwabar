@@ -1,0 +1,93 @@
+{
+  "_comment": "插畫地圖點位,至少需要 8 筆。x/y 是在自繪地圖 SVG 上的百分比座標(0-100),不是真實經緯度,調整點位置就是改這兩個數字。mapUrl 需要部落確認實際地點後才能填入正確的 Google Maps 連結,目前沒有可靠來源前一律保持 null,不要自己猜地址。新增點位範例:{ \"id\": \"example-point\", \"nameZh\": \"地名\", \"nameEn\": \"Place name\", \"namePaiwan\": null, \"storyZh\": \"這裡的故事\", \"storyEn\": \"Story of this place\", \"x\": 50, \"y\": 50, \"mapUrl\": null }",
+  "items": [
+    {
+      "id": "village-entrance-art",
+      "nameZh": "部落入口公共藝術",
+      "nameEn": "Village Entrance Public Art",
+      "namePaiwan": null,
+      "storyZh": "進入土坂前會先經過的公共藝術裝置,延續著部落地景的敘事語彙。",
+      "storyEn": "A public art installation travelers pass before entering Tjuwabar, carrying forward the visual language of the surrounding landscape.",
+      "x": 18,
+      "y": 30,
+      "mapUrl": null
+    },
+    {
+      "id": "lovers-bridge",
+      "nameZh": "情人橋",
+      "nameEn": "Lovers' Bridge",
+      "namePaiwan": null,
+      "storyZh": "土坂的吊橋。小米收成時節,族人在橋頭吟唱,青年男女藉此互道情意。2011 年重建的新橋融入了排灣族圖騰。",
+      "storyEn": "Tjuwabar's suspension bridge. During the millet harvest, villagers sing at the bridgehead, and young couples use the occasion to express affection. Rebuilt in 2011, the new bridge incorporates Paiwan totemic motifs.",
+      "x": 40,
+      "y": 55,
+      "mapUrl": null
+    },
+    {
+      "id": "radan-ancestral-house",
+      "nameZh": "Radan 祖靈屋",
+      "nameEn": "Radan Ancestral House",
+      "namePaiwan": "Radan",
+      "storyZh": "土坂三家傳統領袖之一的祖靈屋,保存相當完整,呈現出類似小型博物館的樣貌。",
+      "storyEn": "The ancestral house of the Radan family, one of Tjuwabar's three chiefly lineages, remarkably well preserved and presented in a form resembling a small museum.",
+      "x": 55,
+      "y": 35,
+      "mapUrl": null
+    },
+    {
+      "id": "vusam-school",
+      "nameZh": "土坂 VUSAM 文化實驗小學",
+      "nameEn": "Tjuwabar VUSAM Cultural Experimental School",
+      "namePaiwan": "vusam",
+      "storyZh": "2017 年轉型的文化實驗小學,是台東縣第一所。詳見學校誌分頁。",
+      "storyEn": "Transformed into a cultural experimental school in 2017 — the first of its kind in Taitung County. See the School page for details.",
+      "x": 62,
+      "y": 60,
+      "mapUrl": null
+    },
+    {
+      "id": "karofeng-workshop",
+      "nameZh": "卡路風工坊",
+      "nameEn": "Karofeng Workshop",
+      "namePaiwan": null,
+      "storyZh": "藤編工藝據點,可體驗製作藤耳杯與月牙藤包。",
+      "storyEn": "A rattan-weaving workshop offering hands-on experience making rattan-rimmed cups and crescent-shaped bags.",
+      "x": 30,
+      "y": 70,
+      "mapUrl": null
+    },
+    {
+      "id": "shenshan-yexionghao",
+      "nameZh": "深山野熊號",
+      "nameEn": "Shenshan Yexiong Hao",
+      "namePaiwan": null,
+      "storyZh": "部落風味餐食據點,菜色隨季節調整。",
+      "storyEn": "A community eatery serving Tjuwabar-style meals that change with the season.",
+      "x": 46,
+      "y": 78,
+      "mapUrl": null
+    },
+    {
+      "id": "budong-life-camp",
+      "nameZh": "不懂生活園區",
+      "nameEn": "Budong Life Camp",
+      "namePaiwan": null,
+      "storyZh": "住宿與露營據點,可與部落夥伴共煮共食。",
+      "storyEn": "A lodging and camping site where travelers can cook and eat alongside community members.",
+      "x": 72,
+      "y": 42,
+      "mapUrl": null
+    },
+    {
+      "id": "dazhugao-stream",
+      "nameZh": "大竹高溪",
+      "nameEn": "Dazhugao Stream",
+      "namePaiwan": null,
+      "storyZh": "「毛蟹的故鄉」——多年來持續進行護溪與毛蟹復育,毛蟹祭目前暫停辦理,靜待生態恢復。",
+      "storyEn": "The 'hometown of the mountain crab' — the site of ongoing river conservation and crab-restoration work. The traditional Crab Festival is currently suspended while the ecology recovers.",
+      "x": 82,
+      "y": 65,
+      "mapUrl": null
+    }
+  ]
+}

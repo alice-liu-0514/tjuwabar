@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <!-- 序廳:太陽放射線 + 陶壺剪影 + 抽象菱形鋸齒(非具象百步蛇) -->
+  <g stroke="#C9973E" stroke-width="1.5" opacity="0.55">
+    <line x1="400" y1="60" x2="400" y2="10" />
+    <line x1="340" y1="70" x2="300" y2="30" />
+    <line x1="460" y1="70" x2="500" y2="30" />
+    <line x1="290" y1="95" x2="240" y2="70" />
+    <line x1="510" y1="95" x2="560" y2="70" />
+    <line x1="250" y1="130" x2="195" y2="120" />
+    <line x1="550" y1="130" x2="605" y2="120" />
+  </g>
+  <circle cx="400" cy="120" r="46" fill="#C9973E" opacity="0.85" />
+  <path
+    d="M340 260 C340 230 360 215 400 215 C440 215 460 230 460 260 L470 400 C470 430 440 450 400 450 C360 450 330 430 330 400 Z"
+    fill="#3A2B1D"
+    stroke="#E8DCC8"
+    stroke-width="1.5"
+    opacity="0.9"
+  />
+  <path d="M355 330 L375 300 L395 330 L415 300 L435 330 L455 300" stroke="#8F3B26" stroke-width="1.5" opacity="0.7" />
+  <path d="M355 380 L375 350 L395 380 L415 350 L435 380 L455 350" stroke="#8F3B26" stroke-width="1.5" opacity="0.7" />
+</svg>

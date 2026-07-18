@@ -1,0 +1,24 @@
+{
+  "_comment": "第四展間。「情人橋」新橋年份(2011)與族語詞彙皆保留可查核來源;若之後有更精確的資訊,直接改這裡的文字即可。",
+  "id": "room-4",
+  "number": "04",
+  "titleZh": "街道就是展場",
+  "titleEn": "The Street Is the Exhibit",
+  "titlePaiwan": null,
+  "accent": "bead-teal",
+  "body": {
+    "zh": [
+      "走在土坂的街道上,圍牆與門戶上的木雕與紋飾本身就是一場展覽。這些裝飾不只是美觀,屋外的紋樣往往能透露居住者的身分與家系位階——路過的人不一定看得懂,但這些牆在對懂得的人說話。",
+      "部落裡的吊橋被稱作「情人橋」。族人會在小米收成的季節於橋頭吟唱,青年男女藉此互道情意。2011 年重建的新橋,將排灣族圖騰融入了橋身設計。",
+      "土坂也被稱為「毛蟹的故鄉」。大竹高溪多年來持續進行護溪與毛蟹復育工作,也因此,原本的毛蟹祭目前暫停辦理,靜待溪流生態恢復。部落入口處的公共藝術,同樣延續著這片地景的敘事。"
+    ],
+    "en": [
+      "Walking through Tjuwabar's streets, the carvings and patterns on walls and doorways form an exhibition of their own. These are not purely decorative — the motifs on a house's exterior often signal the resident's family lineage and social standing. A passerby may not read them, but for those who can, these walls speak.",
+      "The community's suspension bridge is known as the 'Lovers' Bridge.' During the millet harvest season, villagers sing at the bridgehead, and young men and women use the occasion to express affection for one another. The bridge was rebuilt in 2011, its new structure incorporating Paiwan totemic motifs.",
+      "Tjuwabar is also known as 'the hometown of the mountain crab.' For years, the Dazhugao Stream has been the site of ongoing river conservation and crab-restoration work — as a result, the traditional Crab Festival is currently suspended while the stream's ecology recovers. The public art at the village entrance carries this same landscape into its imagery."
+    ]
+  },
+  "illustration": "/illustrations/room-4.svg",
+  "etiquette": null,
+  "exitLinks": null
+}

@@ -1,0 +1,26 @@
+{
+  "_comment": "第六展間,唯一允許使用 accent: millet-green 的展間,呼應 /school 頁。",
+  "id": "room-6",
+  "number": "06",
+  "titleZh": "vusam・種下的未來",
+  "titleEn": "Vusam — Planting the Future",
+  "titlePaiwan": "vusam",
+  "accent": "millet-green",
+  "body": {
+    "zh": [
+      "2017 年,土坂國小轉型為「土坂 VUSAM 文化實驗小學」,是台東縣第一所文化實驗小學。vusam 在排灣語裡意指小米種子,也引申為頭目、繼承——一顆種子,承載著傳承的意義。",
+      "學校的辦學圍繞三個主軸:學力提升、文化紮根、語言復振。四大主題課程依循四季時序展開:漁獵祭、收穫祭、五年祭、狩獵祭,讓孩子在一年的節奏裡認識自己的文化。",
+      "教學方式也帶著這片土地的邏輯:用五年祭的參與人數教孩子概數估算,用小米粽 qavai 的分裝教四則運算;每個學生都有一本族語存摺,班班一週一族語,還有帶著孩子走進山林的探訪獵人課。",
+      "序廳裡陶壺孕育祖先的意象,在這裡化作教室裡一顆顆正在發芽的小米種子。"
+    ],
+    "en": [
+      "In 2017, Tjuwabar Elementary School transformed into 'Tjuwabar VUSAM Cultural Experimental School,' the first cultural experimental school in Taitung County. In Paiwan, vusam means millet seed, and by extension, chief and heir — a single seed carrying the weight of what gets passed on.",
+      "The school's approach rests on three pillars: raising academic achievement, rooting students in culture, and revitalizing the language. Four seasonal theme courses follow the year's rhythm — the fishing and hunting rite, the harvest rite, Maljeveq, and the hunting rite — so children come to know their culture through the pace of a full year.",
+      "The teaching methods carry the logic of this land: using Maljeveq attendance counts to teach children estimation, using the portioning of qavai (millet dumplings) to teach basic arithmetic. Every student keeps a mother-tongue passbook, each class learns one Paiwan phrase a week, and a 'visiting the hunter' course takes children into the mountains.",
+      "The clay pot that cradled the ancestors in the prologue reappears here, as millet seeds sprouting, one by one, in a classroom."
+    ]
+  },
+  "illustration": "/illustrations/room-6.svg",
+  "etiquette": null,
+  "exitLinks": null
+}

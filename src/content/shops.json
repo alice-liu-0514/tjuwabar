@@ -1,0 +1,45 @@
+{
+  "_comment": "店家與體驗清單。category 只能是 workshop / food / stay / tour 四選一。mapUrl 沒有就填 null,新增店家時複製 items 裡的一筆範本即可。範例:{ \"id\": \"example-shop\", \"category\": \"food\", \"name\": \"店名\", \"namePaiwan\": null, \"descriptionZh\": \"中文介紹\", \"descriptionEn\": \"English description\", \"illustration\": \"/illustrations/shops/example.svg\", \"mapUrl\": \"https://maps.google.com/?q=...\" }",
+  "items": [
+    {
+      "id": "karofeng-workshop",
+      "category": "workshop",
+      "name": "卡路風工坊",
+      "namePaiwan": null,
+      "descriptionZh": "藤編工藝工坊,可體驗製作藤耳杯、月牙藤包等傳統編織器物,由部落職人親自教學。",
+      "descriptionEn": "A rattan-weaving workshop where visitors can learn to make rattan-rimmed cups and crescent-shaped rattan bags, taught by local artisans.",
+      "illustration": "/illustrations/shops/karofeng-workshop.svg",
+      "mapUrl": null
+    },
+    {
+      "id": "shenshan-yexionghao",
+      "category": "food",
+      "name": "深山野熊號",
+      "namePaiwan": null,
+      "descriptionZh": "提供部落風味餐食的據點,菜色隨季節與在地食材調整。",
+      "descriptionEn": "A community eatery serving Tjuwabar-style meals, with dishes that change with the season and local ingredients.",
+      "illustration": "/illustrations/shops/shenshan-yexionghao.svg",
+      "mapUrl": null
+    },
+    {
+      "id": "budong-life-camp",
+      "category": "stay",
+      "name": "不懂生活園區",
+      "namePaiwan": null,
+      "descriptionZh": "提供住宿與露營空間,旅人可與部落夥伴共煮共食,體驗部落的日常步調。",
+      "descriptionEn": "Offers lodging and camping space; travelers can cook and share meals alongside community members and experience the everyday pace of village life.",
+      "illustration": "/illustrations/shops/budong-life-camp.svg",
+      "mapUrl": null
+    },
+    {
+      "id": "tjuwabar-time-tour",
+      "category": "tour",
+      "name": "土坂時間 走讀遊程",
+      "namePaiwan": null,
+      "descriptionZh": "由在地品牌「土坂時間」帶領的部落走讀遊程,依季節安排不同的體驗內容,詳情請洽在地窗口。",
+      "descriptionEn": "A guided walking tour led by the local 'Tjuwabar Time' brand, with activities that vary by season. Contact local organizers for current details.",
+      "illustration": "/illustrations/shops/tjuwabar-time-tour.svg",
+      "mapUrl": null
+    }
+  ]
+}

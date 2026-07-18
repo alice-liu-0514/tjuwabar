@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none" preserveAspectRatio="xMidYMax slice">
+  <!-- 中景剪影(視差 0.5):陶壺輪廓 -->
+  <path
+    d="M540 720 C540 640 580 600 600 600 C620 600 660 640 660 720 L680 760 L520 760 Z"
+    fill="none"
+    stroke="#C9973E"
+    stroke-width="2"
+    opacity="0.35"
+  />
+</svg>

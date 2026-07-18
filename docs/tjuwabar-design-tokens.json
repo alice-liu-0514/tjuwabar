@@ -1,0 +1,125 @@
+{
+  "_meta": {
+    "project": "tjuwabar",
+    "style_base": "custom（木雕展覽 / carved-exhibition）",
+    "created_at": "2026-07-18",
+    "concept": "夜裡的木雕廊道：深木色為底，每個展間以不同燈光顯影；立體感來自『刻』（inset 雕刻陰影 + 三層視差），而非漂浮陰影。",
+    "ai_avoidance_notes": "禁止：米白底+赭紅點綴的模板組合（改為深木底）、紫藍漸層、Tailwind blue/indigo、一律 8px 圓角、emoji 圖示、置中英雄區+三欄卡片模板、#D97757 一帶的 terracotta。圖紋倫理：禁止具象百步蛇紋與熊鷹羽毛，僅用抽象幾何衍生語彙。"
+  },
+  "colors": {
+    "ground": {
+      "wood-deep": { "value": "#241A12", "usage": "全站主底色（深木黑，非純黑）" },
+      "wood": { "value": "#3A2B1D", "usage": "次層底色、卡片底" },
+      "wood-warm": { "value": "#54402B", "usage": "hover 底、邊界層" }
+    },
+    "light": {
+      "clay": { "value": "#E8DCC8", "usage": "亮展間底色（陶壺色）、深底上的主要文字" },
+      "clay-dim": { "value": "#C7B79E", "usage": "深底上的次要文字" },
+      "millet-gold": { "value": "#C9973E", "usage": "主強調色：標題點綴、倒數計時、重點刻紋（土黃/小米金）" }
+    },
+    "accent": {
+      "ochre-red": { "value": "#8F3B26", "usage": "第二強調：CTA、祭儀章節、警示性禮儀提醒的框線（赭紅，鐵鏽調，刻意避開 terracotta #D97757 一帶）" },
+      "bead-teal": { "value": "#2E6E63", "usage": "琉璃藍綠：排灣語詞彙標註、連結、互動狀態" },
+      "millet-green": { "value": "#7E9A42", "usage": "限定色：僅第六展間 vusam 與學校誌使用（小米嫩綠）" }
+    },
+    "functional": {
+      "text-on-dark": { "value": "#E8DCC8" },
+      "text-on-light": { "value": "#2B2014" },
+      "text-muted-on-dark": { "value": "#C7B79E" },
+      "text-muted-on-light": { "value": "#6B5B45" },
+      "border-carve-light": { "value": "rgba(232,220,200,0.14)", "usage": "刻痕亮側" },
+      "border-carve-dark": { "value": "rgba(0,0,0,0.45)", "usage": "刻痕暗側" },
+      "notice-amber": { "value": "#B07A2A", "usage": "禮儀/禁忌提醒（不用紅色警示）" }
+    },
+    "rules": [
+      "每頁同時出現的 accent 不超過 2 個",
+      "millet-green 只在 vusam 相關區塊出現，維持『種子』的辨識度",
+      "禁用任何 Tailwind 預設 blue/indigo/violet"
+    ]
+  },
+  "typography": {
+    "display-zh": {
+      "family": "'Noto Serif TC', serif",
+      "weight": 900,
+      "letterSpacing": "0.06em",
+      "usage": "中文展間標題；搭配刻紋門楣使用，模擬鑿刻的厚重"
+    },
+    "display-latin": {
+      "family": "'Fraunces', 'Noto Serif TC', serif",
+      "weight": 600,
+      "opticalSizing": "auto",
+      "usage": "英文標題與大型排灣語詞（Fraunces 的微歪斜有手工雕感）"
+    },
+    "body": {
+      "family": "'Noto Sans TC', 'Inter', sans-serif",
+      "weight": 400,
+      "size": "17px",
+      "lineHeight": 1.85,
+      "usage": "內文；行高放寬營造展牆說明文字的從容"
+    },
+    "paiwan-term": {
+      "family": "'Fraunces', serif",
+      "style": "italic",
+      "weight": 500,
+      "letterSpacing": "0.02em",
+      "color": "bead-teal",
+      "decoration": "dotted underline (1px, offset 4px)",
+      "usage": "行內排灣語詞彙專用；全站唯一使用 italic 的地方"
+    },
+    "caption": {
+      "family": "'Noto Sans TC', sans-serif",
+      "weight": 500,
+      "size": "13px",
+      "letterSpacing": "0.12em",
+      "transform": "uppercase (限拉丁字母)",
+      "usage": "展間編號、圖說、eyebrow"
+    },
+    "scale": {
+      "h1": "clamp(2.4rem, 6vw, 4.2rem)",
+      "h2": "clamp(1.8rem, 4vw, 2.6rem)",
+      "h3": "1.35rem",
+      "body": "17px",
+      "caption": "13px"
+    }
+  },
+  "spacing": {
+    "base": "8px",
+    "scale": [4, 8, 12, 16, 24, 32, 48, 64, 96],
+    "corridor": {
+      "desktop": "160px",
+      "mobile": "96px",
+      "usage": "展間與展間之間的垂直距離（走廊感），刻意大於一般網站的 section 間距"
+    },
+    "reading-width": "62ch",
+    "wide-width": "1120px",
+    "offset-rule": "展間內的圖文允許 ±24px 的非對稱錯位，避免完美置中的模板感"
+  },
+  "radius": {
+    "structural": "0px",
+    "card": "2px",
+    "bead": "9999px",
+    "rule": "結構區塊一律直角（石板/木板）；只有『琉璃珠』類元素（點、標記、倒數數字膠囊）用全圓。禁止中間值的 8px/12px 圓角。"
+  },
+  "shadows": {
+    "carve-inset": {
+      "value": "inset 1px 1px 0 rgba(232,220,200,0.14), inset -1px -2px 0 rgba(0,0,0,0.45)",
+      "usage": "核心手法：模擬刻進木頭的凹面（卡片、門楣、分隔紋）"
+    },
+    "relief-raise": {
+      "value": "0 1px 0 rgba(232,220,200,0.10), 0 12px 32px -16px rgba(12,7,3,0.65)",
+      "usage": "浮雕凸面：hover 時的抬升；陰影為深木色而非純黑"
+    },
+    "lamp": {
+      "value": "0 0 120px 24px rgba(201,151,62,0.08)",
+      "usage": "展間『燈光』：以極低透明度的暖光暈區隔展間，不用漸層背景"
+    }
+  },
+  "motion": {
+    "duration": { "fast": "180ms", "base": "420ms", "slow": "700ms" },
+    "easing": { "carve": "cubic-bezier(0.22, 1, 0.36, 1)" },
+    "parallax-rates": { "foreground-carving": 0.85, "midground-silhouette": 0.5, "background-mountain": 0.18 },
+    "reveal": "opacity 0→1 + translateY 24px→0，交錯 80ms；一個展間只編排一次進場，不做零散特效",
+    "reduced-motion": "prefers-reduced-motion 時停用視差與位移，只保留 opacity",
+    "rule": "動作要『重』：不使用彈跳（spring bounce）、不使用 300ms 以下的內容轉場"
+  }
+}

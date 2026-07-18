@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <!-- 第二展間:三家的火,三束抽象火焰紋交會 -->
+  <g stroke-width="1.5" fill="none">
+    <path d="M260 400 C240 320 280 260 260 180 C300 220 320 280 300 340 C330 300 320 240 350 200" stroke="#8F3B26" opacity="0.8" />
+    <path d="M400 400 C380 300 420 250 400 150 C440 200 450 270 420 340 C450 300 440 230 470 190" stroke="#C9973E" opacity="0.85" />
+    <path d="M540 400 C520 320 560 260 540 180 C580 220 600 280 580 340 C610 300 600 240 630 200" stroke="#8F3B26" opacity="0.8" />
+  </g>
+  <line x1="260" y1="400" x2="540" y2="400" stroke="#E8DCC8" stroke-width="1.5" opacity="0.3" />
+</svg>

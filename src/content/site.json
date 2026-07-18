@@ -1,0 +1,11 @@
+{
+  "_comment": "全站設定。maljeveq.nextYear 改成下一屆五年祭年份即可（例如祭典辦完後改成 2033）；祭典年當年網站會自動顯示特別狀態，不需要另外手動切換。contact.email 尚未確定前保持 null。範例：{ \"maljeveq\": { \"nextYear\": 2028, \"note\": \"實際日期依部落公告\" }, \"contact\": { \"email\": null, \"note\": \"待部落確認\" } }",
+  "maljeveq": {
+    "nextYear": 2028,
+    "note": "實際日期依部落公告為準，本站僅標示年份"
+  },
+  "contact": {
+    "email": null,
+    "note": "聯絡方式待部落與學校確認後填入"
+  }
+}

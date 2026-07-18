@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "brand": "土坂",
+    "exhibition": "展覽",
+    "culture": "文化誌",
+    "map": "地圖走讀",
+    "visit": "商店與體驗",
+    "school": "學校誌",
+    "guide": "旅人須知",
+    "about": "關於本站",
+    "langZh": "中文",
+    "langEn": "EN"
+  },
+  "common": {
+    "openInGoogleMaps": "在 Google Maps 開啟",
+    "backToTop": "回到序廳",
+    "readMore": "看完整段落",
+    "placeholderPending": "資料由學校提供中",
+    "notAvailable": "尚未提供"
+  },
+  "home": {
+    "startButton": "走進第一展間",
+    "countdownTitle": "距離下一屆 maljeveq",
+    "countdownDays": "天",
+    "countdownFestivalYear": "今年正是五年祭年份",
+    "countdownNote": "實際日期依部落公告為準"
+  },
+  "culture": {
+    "title": "文化誌",
+    "subtitleEn": "Culture",
+    "intro": "這裡收錄比敘事主頁更完整的文化背景說明,適合想進一步了解土坂的讀者。",
+    "mythTitle": "創世神話",
+    "mythBody": "太陽、陶壺與百步蛇,是排灣族創世敘事中反覆出現的三個元素。流傳的其中一個版本說,百步蛇長年守護陶壺裡的蛋,直到曙光照入、陶壺裂開,祖先由此誕生。這是流傳版本之一,各家族口傳細節略有出入。",
+    "maljeveqTitle": "五年祭 maljeveq",
+    "maljeveqBody": "五年祭是人神盟約祭,土坂人每五年迎接大武山祖靈下山,重新確認人與神之間的約定。自 1913 年有紀錄以來從未中斷,歷經日治時期與外來宗教仍完整保存,是東排灣群的代表祭儀之一。",
+    "familiesTitle": "三家傳統領袖",
+    "familiesBody": "土坂由 Patjaljinuk(包家)、Saljingusan(古家)、Radan(陳家)三個傳統領袖家系共同構成。Radan 家日治時期自屏東舊古樓遷來,攜來祭祀物與巫師法袋,其祖靈屋今日呈現出類似小型博物館的樣貌。"
+  },
+  "map": {
+    "title": "地圖走讀",
+    "subtitleEn": "Map",
+    "intro": "點擊地圖上的圓點,看看每個地方的故事。",
+    "closeCard": "關閉"
+  },
+  "visit": {
+    "title": "商店與體驗",
+    "subtitleEn": "Visit",
+    "intro": "以下據點資料來自 content/shops.json,新增店家不需要改任何程式碼。",
+    "filterAll": "全部",
+    "filterWorkshop": "工坊體驗",
+    "filterFood": "飲食",
+    "filterStay": "住宿",
+    "filterTour": "遊程"
+  },
+  "school": {
+    "title": "學校誌",
+    "subtitleEn": "School",
+    "philosophyTitle": "辦學理念",
+    "coursesTitle": "四大主題課程",
+    "innovativeTitle": "創新教學",
+    "honorsTitle": "榮譽紀錄",
+    "newsTitle": "最新消息"
+  },
+  "guide": {
+    "title": "旅人須知",
+    "subtitleEn": "Guide",
+    "transportationTitle": "交通",
+    "seasonsTitle": "造訪時節",
+    "faqTitle": "常見問題"
+  },
+  "about": {
+    "title": "關於本站",
+    "subtitleEn": "About",
+    "sourceTitle": "資料來源說明",
+    "sourceBody": "本站內容參考公開文獻、部落與學校提供的資料整理而成。標註「待部落確認」的內容,代表資訊尚待進一步查證,歡迎部落與學校協助補充或指正。",
+    "ethicsTitle": "圖紋文化倫理聲明",
+    "ethicsBody": "本站不使用任何具象的家族專屬紋樣或可辨識的百步蛇、熊鷹羽毛圖形。網站上的裝飾紋樣皆為受排灣族圖紋語彙啟發的抽象幾何設計,不代表任何特定家族。圖紋在排灣族文化中具有階序意義,請勿將本站的抽象裝飾與真實家族紋樣混淆。",
+    "contactTitle": "指正與聯絡",
+    "contactBody": "內容如有錯漏,歡迎部落與學校指正。",
+    "contactPending": "聯絡方式待部落與學校確認後於本頁公告。"
+  },
+  "notFound": {
+    "title": "這個展間還沒開放",
+    "body": "你要找的頁面不存在,或許它還在準備中。",
+    "backHome": "回到展覽首頁"
+  },
+  "footer": {
+    "text": "Tjuwabar 土坂・線上部落文化展覽"
+  }
+}

@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+/*
+  tjuwabar design tokens — 唯一顏色/陰影/間距來源。
+  來源: docs/tjuwabar-design-tokens.json — 不要在元件裡發明新的顏色或陰影值，
+  只能引用這裡的 CSS 變數。
+*/
+
+:root {
+  /* ground */
+  --wood-deep: #241a12;
+  --wood: #3a2b1d;
+  --wood-warm: #54402b;
+
+  /* light */
+  --clay: #e8dcc8;
+  --clay-dim: #c7b79e;
+  --millet-gold: #c9973e;
+
+  /* accent */
+  --ochre-red: #8f3b26;
+  --bead-teal: #2e6e63;
+  --millet-green: #7e9a42;
+
+  /* functional */
+  --text-on-dark: #e8dcc8;
+  --text-on-light: #2b2014;
+  --text-muted-on-dark: #c7b79e;
+  --text-muted-on-light: #6b5b45;
+  --border-carve-light: rgba(232, 220, 200, 0.14);
+  --border-carve-dark: rgba(0, 0, 0, 0.45);
+  --notice-amber: #b07a2a;
+
+  /* shadows */
+  --carve-inset: inset 1px 1px 0 var(--border-carve-light), inset -1px -2px 0 var(--border-carve-dark);
+  --relief-raise: 0 1px 0 rgba(232, 220, 200, 0.1), 0 12px 32px -16px rgba(12, 7, 3, 0.65);
+  --lamp: 0 0 120px 24px rgba(201, 151, 62, 0.08);
+
+  /* motion */
+  --ease-carve: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 420ms;
+  --duration-slow: 700ms;
+
+  /* spacing */
+  --corridor-desktop: 160px;
+  --corridor-mobile: 96px;
+  --reading-width: 62ch;
+  --wide-width: 1120px;
+}
+
+/* Tailwind v4 CSS-first theme: 覆蓋預設 radius scale 為三檔（0 / 2px / 全圓），
+   字型家族改為本站字系。禁止中間值圓角滲入（即使未來有人誤用 rounded-md 也收斂到合規值）。 */
+@theme {
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 2px;
+  --radius-2xl: 2px;
+  --radius-3xl: 2px;
+  --radius-full: 9999px;
+
+  --font-serif-zh: "Noto Serif TC", serif;
+  --font-display: "Fraunces", "Noto Serif TC", serif;
+  --font-sans: "Noto Sans TC", "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--wood-deep);
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--wood-deep);
+    color: var(--text-on-dark);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.85;
+  }
+}
+
+/* 刻紋門楣進場動畫（component-patterns §5） */
+@keyframes lintel-carve {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* 展間內容進場（reveal: opacity 0→1 + translateY 24px→0） */
+@keyframes room-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

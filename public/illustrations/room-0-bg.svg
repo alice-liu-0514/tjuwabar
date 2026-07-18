@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none" preserveAspectRatio="xMidYMax slice">
+  <!-- 遠景山形(視差 0.18) -->
+  <path
+    d="M0 650 L160 480 L260 570 L400 380 L520 560 L650 440 L780 620 L900 470 L1050 610 L1200 500 L1200 800 L0 800 Z"
+    fill="#241A12"
+    opacity="0.9"
+  />
+</svg>

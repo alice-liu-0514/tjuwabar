@@ -1,0 +1,49 @@
+{
+  "_comment": "出口展間,唯一需要 exitLinks 的檔案(四張導流卡)。to 必須是站內真實存在的路徑。",
+  "id": "exit",
+  "number": "終",
+  "titleZh": "旅人備忘",
+  "titleEn": "A Traveler's Notes",
+  "titlePaiwan": null,
+  "accent": "bead-teal",
+  "body": {
+    "zh": [
+      "展覽到這裡告一段落。如果你準備實際造訪土坂,以下四個分頁能幫上忙:走讀地圖標出實際地景與故事,商店與體驗列出可以停留的據點,學校誌認識這裡的教育現場,旅人須知則整理了交通、時節與禮儀提醒。"
+    ],
+    "en": [
+      "The exhibition ends here. If you're planning an actual visit to Tjuwabar, these four pages should help: the map marks real locations and their stories, the Visit page lists places worth stopping by, the School page introduces the local school, and the Guide page covers transportation, timing, and etiquette."
+    ]
+  },
+  "illustration": "/illustrations/exit.svg",
+  "etiquette": null,
+  "exitLinks": [
+    {
+      "to": "/map",
+      "zh": "地圖走讀",
+      "en": "Map",
+      "descriptionZh": "查看走讀地圖",
+      "descriptionEn": "View the illustrated map"
+    },
+    {
+      "to": "/visit",
+      "zh": "商店與體驗",
+      "en": "Visit",
+      "descriptionZh": "找一個可以停留的地方",
+      "descriptionEn": "Find a place to stop by"
+    },
+    {
+      "to": "/school",
+      "zh": "學校誌",
+      "en": "School",
+      "descriptionZh": "認識土坂 VUSAM 文化實驗小學",
+      "descriptionEn": "Learn about Tjuwabar VUSAM School"
+    },
+    {
+      "to": "/guide",
+      "zh": "旅人須知",
+      "en": "Guide",
+      "descriptionZh": "查看交通與禮儀提醒",
+      "descriptionEn": "Check transportation and etiquette notes"
+    }
+  ]
+}

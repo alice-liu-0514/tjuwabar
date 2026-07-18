@@ -1,0 +1,81 @@
+{
+  "_comment": "學校誌內容。honors 與 news 是「陣列新增」模式:要新增一筆,複製陣列裡任一個範本物件、改內容、記得改 id 即可,順序由上到下顯示,新的放最上面。兩個陣列目前是空的,畫面會自動顯示「資料由學校提供中」的佔位文字,不算錯誤。honors 的 year 若不確定填 null。",
+  "nameZh": "土坂 VUSAM 文化實驗小學",
+  "nameEn": "Tjuwabar VUSAM Cultural Experimental School",
+  "vusamNote": {
+    "zh": "vusam 是排灣語的小米種子,也引申為頭目、繼承、種苗與傳承之意。2017 年,土坂國小轉型為文化實驗小學,是台東縣第一所。",
+    "en": "Vusam is Paiwan for millet seed, and by extension means chief, heir, and cultural inheritance. In 2017, Tjuwabar Elementary transformed into a cultural experimental school — the first of its kind in Taitung County."
+  },
+  "philosophy": [
+    {
+      "zh": "學力提升——扎實的基礎學科能力,是孩子走向未來的底氣。",
+      "en": "Academic achievement — a solid grounding in core subjects gives children the confidence to face the future."
+    },
+    {
+      "zh": "文化紮根——讓孩子在生活裡認識、實踐自己的文化,而不只是課本上的知識。",
+      "en": "Cultural rooting — children come to know and practice their culture through daily life, not just through textbooks."
+    },
+    {
+      "zh": "語言復振——族語不只是課程,而是每天都在使用的語言。",
+      "en": "Language revitalization — the mother tongue is not merely a subject, but a language used every day."
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-fishing-hunting",
+      "seasonZh": "漁獵祭",
+      "seasonEn": "Fishing & Hunting Rite",
+      "titleZh": "漁獵祭主題課程",
+      "titleEn": "Fishing & Hunting Rite Theme Course",
+      "descriptionZh": "配合部落漁獵祭時序設計的主題課程,帶孩子認識傳統漁獵知識與規範。",
+      "descriptionEn": "A theme course timed with the community's fishing and hunting rite, introducing children to traditional knowledge and norms around fishing and hunting."
+    },
+    {
+      "id": "course-harvest",
+      "seasonZh": "收穫祭",
+      "seasonEn": "Harvest Rite",
+      "titleZh": "收穫祭主題課程",
+      "titleEn": "Harvest Rite Theme Course",
+      "descriptionZh": "圍繞小米收成時節展開,結合農事、食物與感恩的課程內容。",
+      "descriptionEn": "Built around the millet harvest season, combining farming, food, and gratitude into a single course."
+    },
+    {
+      "id": "course-maljeveq",
+      "seasonZh": "五年祭",
+      "seasonEn": "Maljeveq",
+      "titleZh": "五年祭主題課程",
+      "titleEn": "Maljeveq Theme Course",
+      "descriptionZh": "在五年祭舉行的年度,帶領孩子認識祭儀的意義與自己在其中的角色。",
+      "descriptionEn": "In years when Maljeveq is held, this course helps children understand the rite's meaning and their own role within it."
+    },
+    {
+      "id": "course-hunting",
+      "seasonZh": "狩獵祭",
+      "seasonEn": "Hunting Rite",
+      "titleZh": "狩獵祭主題課程",
+      "titleEn": "Hunting Rite Theme Course",
+      "descriptionZh": "結合探訪獵人課,帶孩子走進山林,認識狩獵倫理與山林知識。",
+      "descriptionEn": "Paired with the 'visiting the hunter' course, taking children into the mountains to learn hunting ethics and forest knowledge."
+    }
+  ],
+  "innovativeTeaching": [
+    {
+      "zh": "文化數學——用五年祭的參與人數教孩子概數估算,用小米粽 qavai 的分裝教四則運算。",
+      "en": "Cultural math — using Maljeveq attendance counts to teach estimation, and the portioning of qavai (millet dumplings) to teach basic arithmetic."
+    },
+    {
+      "zh": "族語存摺——每個學生都有一本記錄族語學習歷程的存摺。",
+      "en": "Mother-tongue passbook — every student keeps a passbook recording their progress learning the Paiwan language."
+    },
+    {
+      "zh": "一週一族語——班班每週固定學習一個族語詞彙或短句。",
+      "en": "One word a week — every class learns one Paiwan word or phrase each week."
+    },
+    {
+      "zh": "探訪獵人課——帶著孩子走進山林,向部落獵人學習。",
+      "en": "Visiting the hunter — taking children into the mountains to learn directly from community hunters."
+    }
+  ],
+  "honors": [],
+  "news": []
+}

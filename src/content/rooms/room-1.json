@@ -1,0 +1,24 @@
+{
+  "_comment": "第一展間。titlePaiwan 用排灣語詞彙時記得同步加進 glossary.json 才能用 PaiwanTerm 元件標註。",
+  "id": "room-1",
+  "number": "01",
+  "titleZh": "大武山的約定",
+  "titleEn": "A Covenant with Dawu Mountain",
+  "titlePaiwan": "maljeveq",
+  "accent": "millet-gold",
+  "body": {
+    "zh": [
+      "maljeveq——五年祭,是排灣族東部群最重要的祭儀,也常被稱為人神盟約祭。每五年一次,土坂人以祭儀迎接大武山的祖靈下山,重新確認人與神之間的約定。",
+      "根據文獻紀錄,土坂的五年祭自 1913 年起從未中斷過。歷經日治時期的管制、外來宗教的傳入,這個祭儀始終被完整保存下來,是目前東排灣群保存最完整的代表性祭儀之一。",
+      "「從未中斷」四個字背後,是好幾個世代的人一次次決定:這件事,無論如何都要繼續做下去。"
+    ],
+    "en": [
+      "Maljeveq — the quinquennial rite — is the most important ceremony of the eastern Paiwan groups, often described as a covenant between people and ancestral spirits. Once every five years, the people of Tjuwabar hold this rite to welcome ancestral spirits down from Dawu Mountain and renew that covenant.",
+      "According to recorded history, Tjuwabar's Maljeveq has continued without interruption since 1913. Through Japanese colonial restrictions and the arrival of foreign religions, the rite has been preserved intact, making it one of the most complete surviving ceremonies among the eastern Paiwan groups today.",
+      "Behind those words — 'without interruption' — are generations of people who, again and again, decided this was something worth continuing no matter what."
+    ]
+  },
+  "illustration": "/illustrations/room-1.svg",
+  "etiquette": null,
+  "exitLinks": null
+}

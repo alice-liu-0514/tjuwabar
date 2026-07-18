@@ -1,0 +1,64 @@
+{
+  "_comment": "旅人須知內容。transportation/seasons 是簡短條列,faq 是問答陣列,新增一筆都用複製貼上的方式。etiquette 內容應與 rooms/room-3.json 的 etiquette 保持一致的莊重語氣(文字不必逐字相同)。",
+  "transportation": [
+    {
+      "zh": "土坂位於台東縣達仁鄉,建議自行開車或包車前往;南迴公路沿線大眾運輸班次有限。",
+      "en": "Tjuwabar is located in Daren Township, Taitung County. Self-driving or a chartered vehicle is recommended, as public transit along the South-Link route runs infrequently."
+    },
+    {
+      "zh": "山區道路多彎,雨後請注意路況;建議白天造訪,避免夜間山路行車。",
+      "en": "Mountain roads here have many curves — watch conditions after rain, and daytime visits are recommended to avoid driving mountain roads at night."
+    }
+  ],
+  "seasons": [
+    {
+      "zh": "小米收成前後(約夏季)適合體驗農事與情人橋的吟唱氛圍。",
+      "en": "Around the millet harvest (roughly summer) is a good time to experience farming activities and the singing atmosphere at Lovers' Bridge."
+    },
+    {
+      "zh": "五年祭年份請留意部落公告,並事先了解參觀禮儀(見下方及第三展間)。",
+      "en": "In Maljeveq years, watch for official community announcements and review visitor etiquette in advance (see below and the third exhibition room)."
+    }
+  ],
+  "etiquette": {
+    "titleZh": "文化禮儀清單",
+    "titleEn": "Cultural Etiquette Checklist",
+    "itemsZh": [
+      "祭儀期間請勿進入核心區域,不跨越祭竿,不觸碰祭儀器物",
+      "拍照前請先詢問是否被允許,部分場合不開放拍攝",
+      "進入私人住宅、祖靈屋等空間前請先徵得同意",
+      "尊重部落作息,避免在非開放時間打擾居民",
+      "圖紋具有階序意義,請勿隨意複製家族專屬紋樣做為個人紀念品"
+    ],
+    "itemsEn": [
+      "During rites, do not enter the core ceremonial area, cross ritual poles, or touch ceremonial implements",
+      "Ask before photographing — some occasions are not open to photography",
+      "Seek permission before entering private homes, ancestral houses, or similar spaces",
+      "Respect the community's daily rhythm and avoid disturbing residents outside open hours",
+      "Patterns and motifs carry hierarchical meaning — please do not copy family-specific patterns as personal souvenirs"
+    ]
+  },
+  "faq": [
+    {
+      "id": "faq-when-to-visit",
+      "questionZh": "什麼時候適合造訪土坂?",
+      "questionEn": "When is a good time to visit Tjuwabar?",
+      "answerZh": "平時皆可造訪,體驗店家與地景;若想遇上五年祭,請留意部落公告並事先了解參觀禮儀。",
+      "answerEn": "Tjuwabar welcomes visitors year-round for its shops and landscape. If you hope to witness Maljeveq, watch for community announcements and review visitor etiquette beforehand."
+    },
+    {
+      "id": "faq-guided-tour",
+      "questionZh": "可以請當地人帶路嗎?",
+      "questionEn": "Can I arrange a local guide?",
+      "answerZh": "可以,「土坂時間」品牌有走讀遊程,詳情請見商店與體驗分頁或與在地窗口聯繫。",
+      "answerEn": "Yes — the 'Tjuwabar Time' brand offers guided walking tours. See the Visit page or contact local organizers for details."
+    },
+    {
+      "id": "faq-photography",
+      "questionZh": "可以自由拍照嗎?",
+      "questionEn": "Can I take photos freely?",
+      "answerZh": "一般地景可以拍照,但祭儀現場、私人住宅與部分文化空間請先徵得同意,詳見文化禮儀清單。",
+      "answerEn": "General landscape photography is fine, but please ask first at ceremonial sites, private homes, and certain cultural spaces — see the etiquette checklist above."
+    }
+  ]
+}
