@@ -22,6 +22,14 @@ for (const p of pages) {
   })
 }
 
+test('從主頁滾動到底部後點連結換頁，新頁面會回到頂端', async ({ page }) => {
+  await page.goto('/')
+  await page.locator('#exit').scrollIntoViewIfNeeded()
+  await page.getByRole('link', { name: '查看走讀地圖' }).click()
+  await expect(page).toHaveURL('/map')
+  expect(await page.evaluate(() => window.scrollY)).toBe(0)
+})
+
 test('不存在的路徑會顯示 404 頁面並可回到首頁', async ({ page }) => {
   await page.goto('/this-page-does-not-exist')
   await expect(page.getByText('這個展間還沒開放')).toBeVisible()
