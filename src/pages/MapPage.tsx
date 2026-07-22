@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { RoomLintel } from '@/components/ui'
 import { autoLinkPaiwanTerms } from '@/lib/paiwanAutoLink'
 import { mapPoints } from '@/lib/content'
+import { withBase } from '@/lib/assetPath'
 import type { SupportedLang } from '@/lib/i18n'
 
 export default function MapPage() {
@@ -20,7 +21,7 @@ export default function MapPage() {
         <div className="mt-10 grid lg:grid-cols-[1.5fr_1fr] gap-8">
           <div
             className="relative aspect-[10/7] bg-[var(--wood-deep)] rounded-[2px] shadow-[var(--carve-inset)] overflow-hidden bg-cover bg-center"
-            style={{ backgroundImage: "url('/illustrations/map-background.svg')" }}
+            style={{ backgroundImage: `url('${withBase('/illustrations/map-background.svg')}')` }}
           >
             {mapPoints.map((p) => (
               <button

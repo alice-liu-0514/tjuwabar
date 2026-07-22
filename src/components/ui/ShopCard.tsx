@@ -1,3 +1,5 @@
+import { withBase } from '@/lib/assetPath'
+
 type ShopCardProps = {
   name: string
   namePaiwan?: string | null
@@ -17,7 +19,7 @@ export function ShopCard({ name, namePaiwan, category, description, illustration
     >
       <div className="aspect-[4/3] bg-[var(--wood-deep)] overflow-hidden">
         <img
-          src={illustration}
+          src={withBase(illustration)}
           alt={`${name} 插畫`}
           loading="lazy"
           className="h-full w-full object-cover opacity-0 transition-opacity duration-[700ms] [&.loaded]:opacity-100"

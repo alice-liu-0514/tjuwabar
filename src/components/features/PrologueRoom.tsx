@@ -3,6 +3,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion
 import { useTranslation } from 'react-i18next'
 import { RoomLintel, Button } from '@/components/ui'
 import { autoLinkPaiwanTerms } from '@/lib/paiwanAutoLink'
+import { withBase } from '@/lib/assetPath'
 import { MilletCountdown } from './MilletCountdown'
 import type { RoomContent } from '@/schemas'
 import type { SupportedLang } from '@/lib/i18n'
@@ -29,19 +30,19 @@ export function PrologueRoom({ room, lang, onEnter }: PrologueRoomProps) {
     <section id={room.id} ref={sectionRef} className="relative min-h-screen overflow-hidden flex items-center">
       <motion.img
         aria-hidden
-        src="/illustrations/room-0-bg.svg"
+        src={withBase('/illustrations/room-0-bg.svg')}
         style={{ y: bgY }}
         className="pointer-events-none absolute inset-0 h-full w-full object-cover"
       />
       <motion.img
         aria-hidden
-        src="/illustrations/room-0-mid.svg"
+        src={withBase('/illustrations/room-0-mid.svg')}
         style={{ y: midY }}
         className="pointer-events-none absolute inset-0 h-full w-full object-cover"
       />
       <motion.img
         aria-hidden
-        src="/illustrations/room-0-fg.svg"
+        src={withBase('/illustrations/room-0-fg.svg')}
         style={{ y: fgY }}
         className="pointer-events-none absolute inset-0 h-full w-full object-cover"
       />

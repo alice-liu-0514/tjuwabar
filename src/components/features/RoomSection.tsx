@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { RoomLintel, EtiquetteNotice, RouterLinkButton } from '@/components/ui'
 import { autoLinkPaiwanTerms } from '@/lib/paiwanAutoLink'
+import { withBase } from '@/lib/assetPath'
 import type { RoomContent } from '@/schemas'
 import type { SupportedLang } from '@/lib/i18n'
 
@@ -82,7 +83,7 @@ export function RoomSection({ room, lang, reverse }: RoomSectionProps) {
         >
           <div className="aspect-[4/3] bg-[var(--wood-deep)] rounded-[2px] shadow-[var(--carve-inset)] overflow-hidden">
             <img
-              src={room.illustration}
+              src={withBase(room.illustration)}
               alt={`${room.titleZh} 插畫`}
               loading="lazy"
               className="h-full w-full object-contain p-6 opacity-0 transition-opacity duration-[700ms] [&.loaded]:opacity-100"
