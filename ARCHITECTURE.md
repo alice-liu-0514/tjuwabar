@@ -44,3 +44,11 @@ Per the design brief, every occurrence of a Paiwan-language term (defined in `co
 ## Routing
 
 `react-router-dom` with a single `Layout` (persistent `Nav` + `Outlet` + footer) wrapping all routes. The narrative homepage (`/`) is the only route with parallax and the three-layer scroll effect (`PrologueRoom`); every other route reuses the same visual language (lintel headers, carve shadows, corridor spacing) at reduced intensity — no parallax, half corridor spacing — per the design principles.
+
+### Deep links on GitHub Pages
+
+The site is a GitHub Pages *project* page (`<user>.github.io/tjuwabar/`), not a domain root, so two things exist purely to make client-side routing survive that:
+
+- `vite.config.ts` only sets `base: '/tjuwabar/'` when the CI build sets `GH_PAGES=true` (see `.github/workflows/deploy.yml`) — local `npm run dev`/`build`/e2e all stay at `base: '/'`, unaffected.
+- `BrowserRouter` in `src/App.tsx` takes `basename={import.meta.env.BASE_URL}` so routes resolve under `/tjuwabar/` in the deployed build and under `/` locally.
+- `public/404.html` + a matching inline script in `index.html` implement the standard [spa-github-pages](https://github.com/rafgraph/spa-github-pages) redirect trick: GitHub Pages serves `404.html` for any unknown path (e.g. a refresh on `/tjuwabar/visit`), which encodes the real path into a query string and redirects to `index.html`; the inline script there decodes it back via `history.replaceState` before react-router reads the URL. This is why `index.html` and `404.html` each carry a small inline `<script>` — see the CSP caveat in `SECURITY.md`.

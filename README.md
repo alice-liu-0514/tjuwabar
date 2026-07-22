@@ -54,7 +54,7 @@ This runs automatically before every build (see `npm run build`). See [ARCHITECT
 
 ## Deployment
 
-Static build deployed via Zeabur (push to `main` → auto-deploy). Build command is `npm run build` (includes content validation), output directory is `dist/`. See [SECURITY.md](./SECURITY.md) for headers/CSP configuration.
+Static build deployed via GitHub Pages (push to `main` → GitHub Actions builds and deploys, see `.github/workflows/deploy.yml`). Uses `react-router`'s `basename` plus a `404.html` redirect trick (spa-github-pages) so deep links like `/visit` work on refresh. See [SECURITY.md](./SECURITY.md) for the header/CSP caveat that comes with plain GitHub Pages hosting.
 
 ## Design system
 
